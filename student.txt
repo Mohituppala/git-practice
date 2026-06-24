@@ -2,3 +2,4 @@ Name: Mohithuppala
 Email: uppalasrimohith@gmail.com
 Course: SDET
 city: Banglore
+Feature: Git branching practice
